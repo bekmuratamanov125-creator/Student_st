@@ -3,7 +3,7 @@ import requests
 
 api_url = ' http://127.0.0.1:8002/predict'
 
-st.title('Student')
+st.title('StudentPerformance')
 gender = st.selectbox('Gender', ['Male', 'Female'])
 race_ethnicity = st.selectbox('race_ethnicity', ['group A', 'group B', 'group C', 'group D', 'group E'])
 parent_education = st.selectbox('parent_education', ["bachelor' s degree", 'high school', "master's degree", 'come college', 'come high school'])
